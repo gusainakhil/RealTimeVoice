@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politics — The Samachar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="page-loader">
+  <div class="loader-logo">The <span>S</span>amachar</div>
+  <div class="loader-bar"></div>
+</div>
+<button id="scroll-top" aria-label="Scroll to top">↑</button>
+
+<nav id="mobile-nav" class="mobile-nav" aria-hidden="true">
+  <button id="mobile-close" class="mobile-nav-close">✕</button>
+  <a href="index.html">Home</a>
+  <a href="category.html">Politics</a>
+  <a href="category.html">Business</a>
+  <a href="category.html">Sports</a>
+  <a href="all-news.html">All News</a>
+</nav>
+
+<div class="ticker-bar">
+  <div class="ticker-label">Breaking</div>
+  <div class="ticker-track">
+    <div class="ticker-inner">
+      <span>Parliament session extended by two weeks on President's orders</span>
+      <span>Cabinet reshuffle expected before state elections, sources say</span>
+      <span>Opposition forms coalition ahead of budget debate in Rajya Sabha</span>
+      <span>Supreme Court stays implementation of new election rules pending review</span>
+      <span>Lok Sabha speaker announces new committee on data protection</span>
+    </div>
+  </div>
+</div>
+
+<header>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">The <span>S</span>amachar</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="category.html" class="active">Politics</a></li>
+        <li><a href="category.html">Business</a></li>
+        <li><a href="category.html">World</a></li>
+        <li><a href="category.html">Sports</a></li>
+        <li><a href="category.html">Technology</a></li>
+        <li><a href="all-news.html">All News</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-dark-toggle" id="dark-toggle" aria-label="Toggle dark mode">☾</button>
+        <button class="btn-subscribe">Subscribe</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <div class="container">
+
+    <!-- Category Header -->
+    <div class="cat-page-header">
+      <div class="cat-page-tag">Section</div>
+      <h1 class="cat-page-title">Politics</h1>
+      <p class="cat-page-desc">In-depth coverage of Parliament, state assemblies, governance and democratic affairs across India.</p>
+    </div>
+
+    <!-- Sub-category pills -->
+    <div style="padding:24px 0 8px;">
+      <div class="category-pills">
+        <button class="pill active">All</button>
+        <button class="pill">Parliament</button>
+        <button class="pill">State</button>
+        <button class="pill">Elections</button>
+        <button class="pill">Policy</button>
+        <button class="pill">Foreign Affairs</button>
+        <button class="pill">Defence</button>
+        <button class="pill">Judiciary</button>
+      </div>
+    </div>
+
+    <!-- Featured + Grid Layout -->
+    <div class="news-grid-main-side reveal" style="margin-bottom:40px;">
+      <!-- Large featured card -->
+      <a href="single.html" class="news-card">
+        <div class="news-card-img-wrap">
+          <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=800&q=80" alt="" class="news-card-img" style="height:320px;" loading="lazy" />
+          <div class="news-card-cat">Feature</div>
+        </div>
+        <h2 class="news-card-title" style="font-size:clamp(1.2rem,3vw,1.8rem);">Historic Constitutional Amendment: Inside the 72-Hour Marathon Parliamentary Session</h2>
+        <p class="news-card-excerpt" style="font-size:.9rem;">Correspondents from both houses of Parliament provide an unprecedented look at the negotiations, the drama and the historic vote that will reshape India's governance for generations.</p>
+        <div class="news-card-meta">
+          <span>Vikram Nair &amp; Sunita Reddy</span>
+          <span class="dot"></span>
+          <span>April 16, 2026</span>
+          <span class="dot"></span>
+          <span>12 min read</span>
+        </div>
+      </a>
+      <!-- 3 smaller side stories -->
+      <div style="display:flex;flex-direction:column;gap:0;">
+        <div class="news-card-h reveal reveal-delay-1">
+          <a href="single.html" style="display:contents;">
+            <div class="news-card-img-wrap" style="margin-bottom:0;">
+              <img src="https://images.unsplash.com/photo-1494172961521-33799ddd43a5?w=200&q=80" alt="" class="news-card-img" loading="lazy" />
+            </div>
+            <div>
+              <div style="font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px;">Parliament</div>
+              <div class="news-card-title" style="font-size:.9rem;">Finance Committee Questions Defence Budget Allocation</div>
+              <div class="news-card-meta" style="margin-top:6px;"><span>3h ago</span><span class="dot"></span><span>4 min</span></div>
+            </div>
+          </a>
+        </div>
+        <div class="news-card-h reveal reveal-delay-2">
+          <a href="single.html" style="display:contents;">
+            <div class="news-card-img-wrap" style="margin-bottom:0;">
+              <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=200&q=80" alt="" class="news-card-img" loading="lazy" />
+            </div>
+            <div>
+              <div style="font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px;">Elections</div>
+              <div class="news-card-title" style="font-size:.9rem;">Election Commission Announces Bihar Poll Schedule for September</div>
+              <div class="news-card-meta" style="margin-top:6px;"><span>6h ago</span><span class="dot"></span><span>3 min</span></div>
+            </div>
+          </a>
+        </div>
+        <div class="news-card-h reveal reveal-delay-3">
+          <a href="single.html" style="display:contents;">
+            <div class="news-card-img-wrap" style="margin-bottom:0;">
+              <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?w=200&q=80" alt="" class="news-card-img" loading="lazy" />
+            </div>
+            <div>
+              <div style="font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px;">Judiciary</div>
+              <div class="news-card-title" style="font-size:.9rem;">Supreme Court Bench to Hear Data Privacy Case on Priority</div>
+              <div class="news-card-meta" style="margin-top:6px;"><span>8h ago</span><span class="dot"></span><span>5 min</span></div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="ornament-divider">— ✦ —</div>
+
+    <!-- News Grid -->
+    <div class="section-header reveal">
+      <div class="section-title">All Political Coverage</div>
+      <a href="all-news.html" class="section-link">Full Archive →</a>
+    </div>
+    <div class="news-grid-3">
+      <div class="news-card reveal reveal-delay-1">
+        <a href="single.html">
+          <div class="news-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1606761568499-6d2451b23c66?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+            <div class="news-card-cat">Policy</div>
+          </div>
+          <h3 class="news-card-title">New National Education Policy: States Push Back on Language Mandate</h3>
+          <p class="news-card-excerpt">Six southern states have written to the Centre demanding modifications to the three-language formula outlined in the revised NEP.</p>
+          <div class="news-card-meta"><span>Rekha Nair</span><span class="dot"></span><span>Apr 15, 2026</span></div>
+        </a>
+      </div>
+      <div class="news-card reveal reveal-delay-2">
+        <a href="single.html">
+          <div class="news-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+            <div class="news-card-cat">State</div>
+          </div>
+          <h3 class="news-card-title">Maharashtra Government Unveils ₹1.2 Lakh Crore Infrastructure Vision Plan</h3>
+          <p class="news-card-excerpt">The ambitious plan covers roads, ports, data centres and affordable housing across all 36 districts of Maharashtra over five years.</p>
+          <div class="news-card-meta"><span>Sandeep More</span><span class="dot"></span><span>Apr 15, 2026</span></div>
+        </a>
+      </div>
+      <div class="news-card reveal reveal-delay-3">
+        <a href="single.html">
+          <div class="news-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+            <div class="news-card-cat">Foreign Affairs</div>
+          </div>
+          <h3 class="news-card-title">PM Modi's State Visit to Japan Yields Six Major Bilateral Agreements</h3>
+          <p class="news-card-excerpt">India and Japan have deepened defence, semiconductor, and green energy cooperation in the most comprehensive bilateral summit in a decade.</p>
+          <div class="news-card-meta"><span>Divya Sharma</span><span class="dot"></span><span>Apr 14, 2026</span></div>
+        </a>
+      </div>
+      <div class="news-card reveal reveal-delay-1">
+        <a href="single.html">
+          <div class="news-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+            <div class="news-card-cat">Defence</div>
+          </div>
+          <h3 class="news-card-title">Indian Army Inducts Domestically Developed Light Combat Helicopter</h3>
+          <p class="news-card-excerpt">The HAL-made Prachand helicopter joins the high-altitude fleet, offering unmatched performance at elevations above 5,000 metres.</p>
+          <div class="news-card-meta"><span>Col. (Retd.) Anil Singh</span><span class="dot"></span><span>Apr 13, 2026</span></div>
+        </a>
+      </div>
+      <div class="news-card reveal reveal-delay-2">
+        <a href="single.html">
+          <div class="news-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+            <div class="news-card-cat">Parliament</div>
+          </div>
+          <h3 class="news-card-title">Women's Reservation Bill: Delimitation Rules Finally Notified</h3>
+          <p class="news-card-excerpt">The government issued the long-awaited delimitation rules that will determine how the 33% reservation for women is implemented in Lok Sabha.</p>
+          <div class="news-card-meta"><span>Pooja Iyer</span><span class="dot"></span><span>Apr 12, 2026</span></div>
+        </a>
+      </div>
+      <div class="news-card reveal reveal-delay-3">
+        <a href="single.html">
+          <div class="news-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1512758017271-d7b84c2113f1?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+            <div class="news-card-cat">Judiciary</div>
+          </div>
+          <h3 class="news-card-title">High Court Orders CBI Probe Into Multi-State Land Acquisition Scam</h3>
+          <p class="news-card-excerpt">A five-judge bench found prima facie evidence of collusion between officials and developers across three states in a ₹4,000 crore case.</p>
+          <div class="news-card-meta"><span>Tarun Sinha</span><span class="dot"></span><span>Apr 11, 2026</span></div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Pagination -->
+    <div class="pagination reveal">
+      <button class="page-btn active">1</button>
+      <button class="page-btn">2</button>
+      <button class="page-btn">3</button>
+      <button class="page-btn" style="width:auto;padding:0 14px;">...</button>
+      <button class="page-btn">12</button>
+      <button class="page-btn" style="width:auto;padding:0 14px;">Next →</button>
+    </div>
+
+  </div>
+</main>
+
+<footer class="footer reveal">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">The <span>S</span>amachar</div>
+          <p class="footer-desc">India's most trusted independent news source since 1947. Unbiased, in-depth reporting.</p>
+          <div class="footer-social">
+            <a href="#">𝕏</a><a href="#">f</a><a href="#">◎</a><a href="#">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Sections</div>
+          <a href="category.html">Politics</a><a href="category.html">Business</a>
+          <a href="category.html">Technology</a><a href="category.html">Sports</a>
+          <a href="category.html">Health</a><a href="category.html">World</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <a href="#">About Us</a><a href="#">Editorial Team</a>
+          <a href="#">Advertise</a><a href="#">Careers</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Subscribe</div>
+          <a href="#">Digital Edition</a><a href="#">Newsletter</a>
+          <a href="#">Podcast</a><a href="#">RSS Feed</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 The Samachar Media Pvt. Ltd. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a><a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

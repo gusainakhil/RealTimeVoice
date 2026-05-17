@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Samachar — India's Finest News Daily</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Page Loader -->
+<div id="page-loader">
+  <div class="loader-logo">The <span>S</span>amachar</div>
+  <div class="loader-bar"></div>
+</div>
+
+<!-- Scroll to top -->
+<button id="scroll-top" aria-label="Scroll to top">↑</button>
+
+<!-- Mobile Nav -->
+<nav id="mobile-nav" class="mobile-nav" aria-hidden="true">
+  <button id="mobile-close" class="mobile-nav-close">✕</button>
+  <a href="index.html">Home</a>
+  <a href="category.html">Politics</a>
+  <a href="category.html">Business</a>
+  <a href="category.html">Sports</a>
+  <a href="all-news.html">All News</a>
+</nav>
+
+<!-- Breaking News Ticker -->
+<div class="ticker-bar">
+  <div class="ticker-label">Breaking</div>
+  <div class="ticker-track">
+    <div class="ticker-inner">
+      <span>Supreme Court delivers landmark judgment on digital privacy rights</span>
+      <span>Budget 2025: Finance Minister announces major infrastructure push</span>
+      <span>Indian team clinches series against Australia with record total</span>
+      <span>ISRO successfully launches communication satellite GSAT-30</span>
+      <span>Monsoon forecast: IMD predicts above-normal rains this year</span>
+      <span>New education policy to be implemented in 12 states from June</span>
+    </div>
+  </div>
+</div>
+
+<!-- Navbar -->
+<header>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">The <span>S</span>amachar</a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="category.html">Politics</a></li>
+        <li><a href="category.html">Business</a></li>
+        <li><a href="category.html">World</a></li>
+        <li><a href="category.html">Sports</a></li>
+        <li><a href="category.html">Technology</a></li>
+        <li><a href="all-news.html">All News</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="btn-dark-toggle" id="dark-toggle" aria-label="Toggle dark mode">☾</button>
+        <button class="btn-subscribe">Subscribe</button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Masthead -->
+  <div class="container">
+    <div class="masthead">
+      <p class="masthead-tagline">"Truth. Clarity. Independence."</p>
+      <h1 class="masthead-logo">The <em>S</em>amachar</h1>
+      <div class="masthead-rule">
+        <div class="masthead-edition">Est. 1947 · Vol. LXXVIII · No. 142 · Thursday, April 16, 2026</div>
+      </div>
+    </div>
+  </div>
+  <div class="date-bar-wrap">
+    <div class="date-bar">
+      <span>☁ Dehradun — 22°C, Partly Cloudy</span>
+      <span>Sensex: 75,240 ▲ 1.2% &nbsp;|&nbsp; Nifty: 22,800 ▲ 0.9%</span>
+      <span>USD/INR: ₹83.45</span>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<main>
+  <div class="container">
+    <div class="hero reveal" style="margin-top:24px;">
+      <!-- Main featured story -->
+      <a href="single.html" class="hero-main">
+        <img
+          src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=900&q=80"
+          alt="Featured story"
+          class="hero-img"
+          loading="eager"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="hero-cat">Politics</div>
+          <h2 class="hero-headline">Parliament Passes Historic Constitutional Amendment Reshaping Federal Structure</h2>
+          <div class="hero-meta">By Vikram Nair &nbsp;·&nbsp; April 16, 2026 &nbsp;·&nbsp; 6 min read</div>
+        </div>
+      </a>
+      <!-- Side stories -->
+      <div class="hero-sidebar">
+        <a href="single.html" class="hero-side-item">
+          <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=200&q=80" alt="" class="hero-side-img" />
+          <div>
+            <div class="hero-side-cat">Business</div>
+            <div class="hero-side-title">RBI Cuts Repo Rate by 25 Basis Points — Third Time This Year</div>
+            <div class="hero-side-meta">Ananya Bose · 3h ago</div>
+          </div>
+        </a>
+        <a href="single.html" class="hero-side-item">
+          <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=200&q=80" alt="" class="hero-side-img" />
+          <div>
+            <div class="hero-side-cat">Sports</div>
+            <div class="hero-side-title">India Beats Pakistan in High-Voltage Asia Cup Semifinal Thriller</div>
+            <div class="hero-side-meta">Rohit Kapoor · 5h ago</div>
+          </div>
+        </a>
+        <a href="single.html" class="hero-side-item">
+          <img src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=200&q=80" alt="" class="hero-side-img" />
+          <div>
+            <div class="hero-side-cat">Technology</div>
+            <div class="hero-side-title">ISRO's New Reusable Launch Vehicle Completes Third Successful Mission</div>
+            <div class="hero-side-meta">Deepa Rao · 7h ago</div>
+          </div>
+        </a>
+        <a href="single.html" class="hero-side-item">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200&q=80" alt="" class="hero-side-img" />
+          <div>
+            <div class="hero-side-cat">World</div>
+            <div class="hero-side-title">UN Security Council Holds Emergency Session on Middle East Tensions</div>
+            <div class="hero-side-meta">Priyanka Sen · 9h ago</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <!-- ── Latest News + Sidebar ── -->
+    <section class="section main-sidebar">
+      <div>
+        <div class="section-header reveal">
+          <div class="section-title">Latest News</div>
+          <div class="section-tag">Today</div>
+          <a href="all-news.html" class="section-link">View All →</a>
+        </div>
+        <div class="news-grid-3">
+          <div class="news-card reveal reveal-delay-1">
+            <a href="single.html">
+              <div class="news-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+                <div class="news-card-cat">Environment</div>
+              </div>
+              <h3 class="news-card-title">India Pledges Net-Zero by 2060 at Global Climate Conclave in Mumbai</h3>
+              <p class="news-card-excerpt">Environment Minister announced an ambitious 15-year roadmap backed by ₹8 lakh crore investment in renewable energy infrastructure.</p>
+              <div class="news-card-meta">
+                <span>Meera Pillai</span>
+                <span class="dot"></span>
+                <span>April 16, 2026</span>
+                <span class="dot"></span>
+                <span>4 min</span>
+              </div>
+            </a>
+          </div>
+          <div class="news-card reveal reveal-delay-2">
+            <a href="single.html">
+              <div class="news-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+                <div class="news-card-cat">Technology</div>
+              </div>
+              <h3 class="news-card-title">IIT Researchers Develop AI That Diagnoses Rare Diseases With 97% Accuracy</h3>
+              <p class="news-card-excerpt">The system trained on 10 million patient records can identify over 400 rare genetic disorders from simple blood tests.</p>
+              <div class="news-card-meta">
+                <span>Karan Sethi</span>
+                <span class="dot"></span>
+                <span>April 16, 2026</span>
+                <span class="dot"></span>
+                <span>5 min</span>
+              </div>
+            </a>
+          </div>
+          <div class="news-card reveal reveal-delay-3">
+            <a href="single.html">
+              <div class="news-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+                <div class="news-card-cat">Urban</div>
+              </div>
+              <h3 class="news-card-title">Delhi Metro Phase 5 to Cover 110 km, Connect 20 New Neighbourhoods</h3>
+              <p class="news-card-excerpt">Cabinet approval expected by next month as authorities finalise alignment for the ambitious expansion covering peripheral districts.</p>
+              <div class="news-card-meta">
+                <span>Neha Joshi</span>
+                <span class="dot"></span>
+                <span>April 16, 2026</span>
+                <span class="dot"></span>
+                <span>3 min</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Ornament -->
+        <div class="ornament-divider">— ✦ —</div>
+
+        <!-- Trending Section -->
+        <div class="section-header reveal">
+          <div class="section-title">Trending</div>
+          <div class="section-tag">Hot</div>
+          <a href="all-news.html" class="section-link">More →</a>
+        </div>
+        <div class="news-grid-3">
+          <div class="news-card reveal reveal-delay-1">
+            <a href="single.html">
+              <div class="news-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+                <div class="news-card-cat">Economy</div>
+              </div>
+              <h3 class="news-card-title">GDP Growth Beats Forecast at 7.4%, Highest in Five Quarters</h3>
+              <p class="news-card-excerpt">Strong manufacturing output and record services exports lifted India's economic growth well above analyst expectations.</p>
+              <div class="news-card-meta">
+                <span>Arun Malhotra</span>
+                <span class="dot"></span>
+                <span>Apr 15, 2026</span>
+              </div>
+            </a>
+          </div>
+          <div class="news-card reveal reveal-delay-2">
+            <a href="single.html">
+              <div class="news-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1521747116042-5a810fda9664?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+                <div class="news-card-cat">Education</div>
+              </div>
+              <h3 class="news-card-title">New National Curriculum Framework Sparks Debate Among Educators</h3>
+              <p class="news-card-excerpt">Proposed changes to school curricula have divided teachers, parents and policymakers, with hearings underway across state capitals.</p>
+              <div class="news-card-meta">
+                <span>Shweta Gupta</span>
+                <span class="dot"></span>
+                <span>Apr 15, 2026</span>
+              </div>
+            </a>
+          </div>
+          <div class="news-card reveal reveal-delay-3">
+            <a href="single.html">
+              <div class="news-card-img-wrap">
+                <img src="https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=500&q=80" alt="" class="news-card-img" loading="lazy" />
+                <div class="news-card-cat">Health</div>
+              </div>
+              <h3 class="news-card-title">India Launches Universal Cancer Screening Programme for Rural Areas</h3>
+              <p class="news-card-excerpt">Mobile diagnostic units will travel to 5 lakh villages offering free screening for the five most common cancers in the country.</p>
+              <div class="news-card-meta">
+                <span>Dr. Riya Mehta</span>
+                <span class="dot"></span>
+                <span>Apr 14, 2026</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Opinion Section -->
+        <div class="section-header reveal" style="margin-top:48px;">
+          <div class="section-title">Opinion</div>
+        </div>
+        <div class="reveal">
+          <div class="opinion-card">
+            <a href="single.html">
+              <p class="opinion-quote">"The new constitutional amendment is not a reform — it is a reimagining of what federalism means in 21st-century India."</p>
+              <div class="opinion-author">— Prof. Aditya Kumar, Constitutional Law, JNU</div>
+            </a>
+          </div>
+          <div class="opinion-card">
+            <a href="single.html">
+              <p class="opinion-quote">"We are at an inflection point in our relationship with technology. The question is whether AI will serve our democracy or slowly erode it."</p>
+              <div class="opinion-author">— Tanya Choudhary, Digital Rights Advocate</div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <aside>
+        <div class="sidebar-widget reveal">
+          <div class="sidebar-widget-title">Most Read</div>
+          <div class="sidebar-list-item">
+            <div class="sidebar-list-num">01</div>
+            <a href="single.html" class="sidebar-list-title">Parliament Amendment: What It Means for You</a>
+          </div>
+          <div class="sidebar-list-item">
+            <div class="sidebar-list-num">02</div>
+            <a href="single.html" class="sidebar-list-title">RBI Rate Cut: Home Loans Set to Get Cheaper</a>
+          </div>
+          <div class="sidebar-list-item">
+            <div class="sidebar-list-num">03</div>
+            <a href="single.html" class="sidebar-list-title">India vs Pakistan: Match Highlights & Scorecard</a>
+          </div>
+          <div class="sidebar-list-item">
+            <div class="sidebar-list-num">04</div>
+            <a href="single.html" class="sidebar-list-title">Why India's AI Boom Could Be Its Next Industrial Revolution</a>
+          </div>
+          <div class="sidebar-list-item">
+            <div class="sidebar-list-num">05</div>
+            <a href="single.html" class="sidebar-list-title">Uttarakhand's Water Crisis: A Story of Disappearing Glaciers</a>
+          </div>
+        </div>
+
+        <div class="promo-box">Advertisement</div>
+
+        <div class="sidebar-widget reveal">
+          <div class="sidebar-widget-title">Sports Highlights</div>
+          <div class="news-card-h">
+            <a href="single.html" style="display:contents;">
+              <div class="news-card-img-wrap" style="margin-bottom:0;">
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=200&q=80" alt="" class="news-card-img" loading="lazy" />
+              </div>
+              <div>
+                <div style="font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px;">Cricket</div>
+                <div class="news-card-title" style="font-size:.85rem;">Kohli Scores Century as India Chase Record Target</div>
+                <div class="news-card-meta" style="margin-top:6px;">2h ago</div>
+              </div>
+            </a>
+          </div>
+          <div class="news-card-h">
+            <a href="single.html" style="display:contents;">
+              <div class="news-card-img-wrap" style="margin-bottom:0;">
+                <img src="https://images.unsplash.com/photo-1543326727-cf6c39e8f84c?w=200&q=80" alt="" class="news-card-img" loading="lazy" />
+              </div>
+              <div>
+                <div style="font-size:.6rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px;">Football</div>
+                <div class="news-card-title" style="font-size:.85rem;">ISL Final: Mumbai City FC Lifts Trophy for Third Year Running</div>
+                <div class="news-card-meta" style="margin-top:6px;">6h ago</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <div class="weather-widget reveal">
+          <div class="weather-icon">🌤</div>
+          <div>
+            <div class="weather-temp">22°C</div>
+            <div class="weather-desc">Partly Cloudy</div>
+            <div class="weather-loc">Dehradun, Uttarakhand</div>
+          </div>
+        </div>
+
+        <div class="sidebar-widget reveal">
+          <div class="sidebar-widget-title">Business Pulse</div>
+          <div style="border-bottom:1px solid var(--border-light);padding:10px 0;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:.8rem;color:var(--mid);">Sensex</span>
+            <span style="font-size:.85rem;font-weight:600;color:#229954;">75,240 ▲</span>
+          </div>
+          <div style="border-bottom:1px solid var(--border-light);padding:10px 0;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:.8rem;color:var(--mid);">Nifty 50</span>
+            <span style="font-size:.85rem;font-weight:600;color:#229954;">22,800 ▲</span>
+          </div>
+          <div style="border-bottom:1px solid var(--border-light);padding:10px 0;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:.8rem;color:var(--mid);">Gold /10g</span>
+            <span style="font-size:.85rem;font-weight:600;color:#c0392b;">₹74,200 ▼</span>
+          </div>
+          <div style="padding:10px 0;display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:.8rem;color:var(--mid);">USD / INR</span>
+            <span style="font-size:.85rem;font-weight:600;color:var(--mid);">₹83.45 —</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Categories Strip -->
+    <section class="section reveal">
+      <div class="section-header">
+        <div class="section-title">Explore Categories</div>
+      </div>
+      <div class="news-grid-4">
+        <a href="category.html" class="news-card">
+          <div class="news-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=400&q=80" alt="" class="news-card-img" loading="lazy" style="height:160px;" />
+            <div class="news-card-cat">Politics</div>
+          </div>
+          <h3 class="news-card-title" style="font-size:.95rem;">Power, Policy &amp; Parliament</h3>
+        </a>
+        <a href="category.html" class="news-card">
+          <div class="news-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=400&q=80" alt="" class="news-card-img" loading="lazy" style="height:160px;" />
+            <div class="news-card-cat">Business</div>
+          </div>
+          <h3 class="news-card-title" style="font-size:.95rem;">Markets, Money &amp; Economy</h3>
+        </a>
+        <a href="category.html" class="news-card">
+          <div class="news-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=400&q=80" alt="" class="news-card-img" loading="lazy" style="height:160px;" />
+            <div class="news-card-cat">Technology</div>
+          </div>
+          <h3 class="news-card-title" style="font-size:.95rem;">Innovation &amp; Digital India</h3>
+        </a>
+        <a href="category.html" class="news-card">
+          <div class="news-card-img-wrap">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=400&q=80" alt="" class="news-card-img" loading="lazy" style="height:160px;" />
+            <div class="news-card-cat">Sports</div>
+          </div>
+          <h3 class="news-card-title" style="font-size:.95rem;">Cricket, Football &amp; Beyond</h3>
+        </a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer reveal">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">The <span>S</span>amachar</div>
+          <p class="footer-desc">India's most trusted independent news source since 1947. We bring you unbiased, in-depth reporting from every corner of the country and the world.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">◎</a>
+            <a href="#" aria-label="YouTube">▶</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Sections</div>
+          <a href="category.html">Politics</a>
+          <a href="category.html">Business</a>
+          <a href="category.html">Technology</a>
+          <a href="category.html">Sports</a>
+          <a href="category.html">Health</a>
+          <a href="category.html">World</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Company</div>
+          <a href="#">About Us</a>
+          <a href="#">Editorial Team</a>
+          <a href="#">Advertise</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Subscribe</div>
+          <a href="#">Digital Edition</a>
+          <a href="#">Print Edition</a>
+          <a href="#">Newsletter</a>
+          <a href="#">Podcast</a>
+          <a href="#">RSS Feed</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2026 The Samachar Media Pvt. Ltd. All rights reserved.</div>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
